@@ -26,10 +26,6 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=Keerthanaaa-24&label=Profile%20Views&style=for-the-badge&color=FF69B4" alt="Profile Views" />
 
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,100:B388FF&height=2&section=header" width="60%" alt="divider" />
-
 </div>
 
 <br>
@@ -67,13 +63,8 @@
 <h2>🛠️ Tech Stack</h2>
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,pytorch,tensorflow,sklearn,opencv,fastapi,flask,mysql,docker,aws,gcp,linux,git,github,vscode&perline=9" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,pytorch,tensorflow,sklearn,opencv,fastapi,flask,mysql,docker,aws,gcp,azure,linux,git,github,vscode&perline=9" alt="Tech Stack" />
 </a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Pandas-9D4EDD?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-FF69B4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 
 <br><br>
 
@@ -97,76 +88,7 @@
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Keerthanaaa-24&theme=transparent&ring=9D4EDD&fire=FF1493&currStreakLabel=C2185B&currStreakNum=3D0A5C&sideLabels=7B2CBF&sideNums=3D0A5C&dates=6B4A5A&border=D8B4FE&background=00000000">
 </picture>
 
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Keerthanaaa-24&bg_color=0d1117&color=F8BBD0&line=B388FF&point=FF69B4&area=true&area_color=9D4EDD&hide_border=true&title_color=EF93C4&custom_title=Contribution%20Activity">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Keerthanaaa-24&bg_color=ffffff&color=5B1A7A&line=9D4EDD&point=FF1493&area=true&area_color=E0B3FF&hide_border=true&title_color=C2185B&custom_title=Contribution%20Activity">
-  <img alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Keerthanaaa-24&bg_color=ffffff&color=5B1A7A&line=9D4EDD&point=FF1493&area=true&area_color=E0B3FF&hide_border=true&title_color=C2185B&custom_title=Contribution%20Activity" width="95%">
-</picture>
-
 </div>
-
-<br>
-
-<!-- ═══════════════════════════ CONTRIBUTION SNAKE ═══════════════════════════ -->
-<div align="center">
-
-<h2>🐍 Contribution Snake</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keerthanaaa-24/Keerthanaaa-24/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Keerthanaaa-24/Keerthanaaa-24/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Keerthanaaa-24/Keerthanaaa-24/output/github-contribution-grid-snake.svg" width="95%">
-</picture>
-
-</div>
-
-<!--
-  ══════════════════════════════════════════════════════════════
-  GITHUB ACTION SETUP (Pink-Violet Snake)
-  Create the file: .github/workflows/snake.yml in this repo
-  with the content below, then run the workflow once manually
-  (Actions tab → "Generate Snake" → Run workflow).
-  Make sure Settings → Actions → General → Workflow permissions
-  is set to "Read and write permissions".
-  ──────────────────────────────────────────────────────────────
-
-  name: Generate Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-    push:
-      branches:
-        - main
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      timeout-minutes: 10
-      steps:
-        - name: Generate snake SVGs
-          uses: Platane/snk/svg-only@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-contribution-grid-snake.svg?color_snake=9D4EDD&color_dots=f3e5f5,F8BBD0,EF93C4,FF69B4,C2185B
-              dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=B388FF&color_dots=21262d,5b2a6e,9d4edd,FF69B4,F8BBD0
-
-        - name: Push to output branch
-          uses: crazy-max/ghaction-github-pages@v3.1.0
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  ══════════════════════════════════════════════════════════════
--->
 
 <br>
 
@@ -189,11 +111,4 @@
 
 <i>💜 Thanks for stopping by! If you like what you see, drop a ⭐ and say hi!</i>
 
-</div>
-
-<br>
-
-<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:B388FF,100:6a1b9a&height=140&section=footer" width="100%" alt="Footer" />
 </div>
