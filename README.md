@@ -1,14 +1,14 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a2e,45:6a1b9a,100:FF69B4&height=240&section=header&text=KEERTHANA%20M%20R&fontSize=54&fontColor=F8BBD0&fontAlignY=38&desc=AI%20%26%20ML%20Enthusiast%20%E2%80%A2%20Cloud%20Learner%20%E2%80%A2%20Builder&descSize=18&descColor=D1B3FF&descAlignY=58">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFC1E3,50:E0B3FF,100:B388FF&height=240&section=header&text=KEERTHANA%20M%20R&fontSize=54&fontColor=3D0A5C&fontAlignY=38&desc=AI%20%26%20ML%20Enthusiast%20%E2%80%A2%20Cloud%20Learner%20%E2%80%A2%20Builder&descSize=18&descColor=5B1A7A&descAlignY=58">
-  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC1E3,50:E0B3FF,100:B388FF&height=240&section=header&text=KEERTHANA%20M%20R&fontSize=54&fontColor=3D0A5C&fontAlignY=38&desc=AI%20%26%20ML%20Enthusiast%20%E2%80%A2%20Cloud%20Learner%20%E2%80%A2%20Builder&descSize=18&descColor=5B1A7A&descAlignY=58" width="100%">
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:B388FF,100:6a1b9a&height=200&section=header" width="100%" alt="Banner" />
 
 <!-- ═══════════════════════════ TITLE ═══════════════════════════ -->
 <h1 align="center">Hey there, I'm KEERTHANA M R 👋</h1>
+
+<p align="center">
+  <b>AI &amp; ML Enthusiast • Cloud Learner • Builder</b>
+</p>
 
 <!-- ═══════════════════════════ TYPING SVG ═══════════════════════════ -->
 <a href="https://github.com/Keerthanaaa-24">
@@ -67,8 +67,13 @@
 <h2>🛠️ Tech Stack</h2>
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,pytorch,tensorflow,sklearn,pandas,numpy,opencv,fastapi,flask,mysql,docker,aws,gcp,linux,git,github,vscode&perline=10" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,pytorch,tensorflow,sklearn,opencv,fastapi,flask,mysql,docker,aws,gcp,linux,git,github,vscode&perline=9" alt="Tech Stack" />
 </a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Pandas-9D4EDD?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-FF69B4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 
 <br><br>
 
@@ -183,10 +188,6 @@
 <br><br>
 
 <i>💜 Thanks for stopping by! If you like what you see, drop a ⭐ and say hi!</i>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,100:B388FF&height=2&section=header" width="60%" alt="divider" />
 
 </div>
 
