@@ -41,13 +41,6 @@
         Hi! I'm <b>KEERTHANA M R</b>, a passionate developer who loves turning ideas into clean,
         functional, and beautiful digital experiences.
       </p>
-      <ul>
-        <li>🔭 Currently working on <b>[YOUR CURRENT PROJECT]</b></li>
-        <li>🌱 Currently learning <b>[TECHNOLOGY / SKILL]</b></li>
-        <li>👯 Looking to collaborate on <b>[OPEN SOURCE / PROJECT TYPE]</b></li>
-        <li>💬 Ask me about <b>[YOUR EXPERTISE]</b></li>
-        <li>⚡ Fun fact: <b>[YOUR FUN FACT]</b></li>
-      </ul>
     </td>
     <td width="35%" align="center" valign="middle">
       <img src="https://github.com/Keerthanaaa-24.png" alt="KEERTHANA M R" width="220" style="border-radius: 50%;" />
