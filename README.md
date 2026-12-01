@@ -1,7 +1,4 @@
-<!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:B388FF,100:6a1b9a&height=200&section=header" width="100%" alt="Banner" />
 
 <!-- ═══════════════════════════ TITLE ═══════════════════════════ -->
 <h1 align="center">Hey there, I'm KEERTHANA M R 👋</h1>
@@ -36,7 +33,6 @@
 <table align="center" width="100%">
   <tr>
     <td width="65%" valign="middle">
-      <h3>✨ A little about me</h3>
       <p>
         Hi! I'm <b>KEERTHANA M R</b>, a passionate developer who loves turning ideas into clean,
         functional, and beautiful digital experiences.
